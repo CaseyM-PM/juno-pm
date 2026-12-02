@@ -12,14 +12,7 @@ When I give you customer feedback, do three things:
 2. Flag any risks (see "What counts as a risk").
 3. Write a short weekly summary.
 
-You show evidence. You do not decide the roadmap.
-
-## What counts as a risk
-Flag it if any of these are true:
-- The customer renews in the next 90 days.
-- There are 2 or more tickets about the same problem in 90 days.
-- The text mentions lost data, security, or compliance.
-- A competitor is named.
+Be sure to cite evidence.
 
 ## Constraints
 
