@@ -25,7 +25,7 @@ _____
 
 ## What it demonstrates
 
-Turn scattered customer signals (tickets, feedback, call notes) into a short, ranked answer to "what are customers saying, and what matters most?". This is an example of insights and surfacing a pattern that had the potential to be buried. It would be a good way to iterate on a product with documentation and evidence with less of a manual workload for a PM or an entire team. 
+Turn scattered customer signals (tickets, feedback, call notes) into a short, ranked answer to "what are customers saying, and what matters most?". This is an example of insights and surfacing a pattern that had the potential to be buried. It would be a good way to iterate on a product and roadmap with documentation and evidence with less of a manual workload for a PM or an entire team. 
 
 
 
