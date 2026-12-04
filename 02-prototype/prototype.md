@@ -19,6 +19,7 @@ First draft: file:///Users/mcguirec/Downloads/Product%20Signal%20Brief%20(1).htm
 
 Final draft: file:///Users/mcguirec/Downloads/Product%20Signal%20Brief%20(2).html
 
+Image: <img width="2550" height="1720" alt="image" src="https://github.com/user-attachments/assets/5e82650f-21ae-4778-afa8-0dcc1a461490" />
 
 _____
 
