@@ -1,15 +1,29 @@
 # Prototype · Juno
 
 > Module 2 · Prototype the Idea Worth Building. The working build that tests your idea, made with your build tool of choice.
+> Prompt: Creating a prototype around this signals to insight piller titled "Product Signal Brief"
+
+Role: product manager responsible for compiling Customer feedback on a beta for data product
+Task: create a prototype of a chat bot pop-up that compiles customer feedback like "can this be closer to real time" or "can we add personal identifiers for the customers in the data"
+Constraints:
+Cite the Slack ticket ID or Jira key for every claim you make.
+Never invent customer names, ARR figures, contractual terms, metrics, or PII.
+Never include PII for customer
+
+ 
+
+Format:  chat bot pop-up with different boxes that are labeled "consistent feedback" "engineering constraints" "one-off requests" "low hanging fruit" please add a reasonable example for each one for the prototype
 
 ## Prototype link
+First draft: file:///Users/mcguirec/Downloads/Product%20Signal%20Brief%20(1).html
 
-_The public share URL from your build tool._
+Final draft: file:///Users/mcguirec/Downloads/Product%20Signal%20Brief%20(2).html
+
 
 _____
 
 ## What it demonstrates
 
-_The one flow this prototype proves._
+Would be a good way to iterate on a product with documentation and evidence and less of a workload on a PM or entire team. 
 
 _____
