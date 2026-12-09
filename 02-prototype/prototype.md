@@ -1,7 +1,7 @@
 # Prototype · Juno
 
 > Module 2 · Prototype the Idea Worth Building. The working build that tests your idea, made with your build tool of choice.
-> Prompt: Creating a prototype around this signals to insight piller titled "Product Signal Brief"
+> Prompt: Creating a prototype around this signals to insight pillar titled "Product Signal Brief"
 
 Role: product manager responsible for compiling Customer feedback on a beta for data product
 Task: create a prototype of a chat bot pop-up that compiles customer feedback like "can this be closer to real time" or "can we add personal identifiers for the customers in the data"
