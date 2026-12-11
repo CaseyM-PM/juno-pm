@@ -2,7 +2,7 @@
 
 ## Problem & user
 
-The user is the RocketShip PM responsible for collecting customer feedback on the beta of [data product name]. Each week they read through beta Slack channels and the beta Jira project by hand to decide which items matter most: what many customers are asking for, what is getting worse, what is risky, and what is cheap to fix. That takes [X hours] a week, and the result depends on memory. A loud customer posting five times can look like five customers, and old issues get reported as new.
+The user is the RocketShip PM responsible for collecting customer feedback on the beta of our product. Each week they read through beta Slack channels and the beta Jira project by hand to decide which items matter most: what many customers are asking for, what is getting worse, what is risky, and what is cheap to fix. That takes 10 a week, and the result depends on memory. A loud customer posting five times can look like five customers, and old issues get reported as new.
 
 Product Signal Brief is a pop-up inside Juno ("Signals to insight" pillar) that compiles beta feedback into a weekly brief with sourced themes ranked by importance, low-hanging fruit, consistent feedback, risks, and trend labels. Importance is ranked by the number of distinct customer orgs raising a theme first, then by a risk flag, then by recency. Feedback that spans several orgs outranks feedback from one org, however many times that org posts it.
 
